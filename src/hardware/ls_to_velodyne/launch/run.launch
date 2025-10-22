@@ -1,0 +1,6 @@
+<!---->
+<launch>
+
+<node pkg="ls_to_velodyne" type="ls_to_velodyne"   name="rs_converter"  respawn="true"/>
+
+</launch>
